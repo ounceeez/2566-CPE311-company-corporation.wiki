@@ -1,7 +1,9 @@
 Welcome to the 2566-CPE311-company-corporation wiki!
 
+
 Here is our Gantt chart
 https://docs.google.com/spreadsheets/d/1fbuC52QwG818dsPy7yrvokTx3C4oTpvKadQpOwpWbys/edit?usp=sharing
 
-test
-![2111310039_Rifa-e Hayeelohmae_L30_P72](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/d618c6c4-7d5f-4b60-8a2b-9d94a3a935bb)
+
+Project overall
+![B5D61F85-E788-4536-81CB-68AF79667833](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/eb44b28e-b02e-4358-9ece-3c1f7e1ff6bf)
