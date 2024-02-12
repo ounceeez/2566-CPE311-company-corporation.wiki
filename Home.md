@@ -10,6 +10,7 @@ Project overall
 ![S__7176199](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/93200996-a716-497f-8df4-6844c5d86053)
 ![567724](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/3ca574c4-e399-438e-9f87-ba6b34dce5d1)
 
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/37ebdda5-10a2-49f4-b7fb-4818091efe74)
 
 
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/4acb9733-a967-4af2-9f2d-4240602d4751)
