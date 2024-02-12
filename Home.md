@@ -15,3 +15,9 @@ Project overall
 
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/4acb9733-a967-4af2-9f2d-4240602d4751)
 
+
+https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/60f47060-dcdd-4cec-955f-ce35f5ac3390
+
+
+
+
