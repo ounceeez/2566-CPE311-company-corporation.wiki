@@ -8,14 +8,13 @@ https://docs.google.com/spreadsheets/d/1fbuC52QwG818dsPy7yrvokTx3C4oTpvKadQpOwpW
 Project overall
 ![B5D61F85-E788-4536-81CB-68AF79667833](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/eb44b28e-b02e-4358-9ece-3c1f7e1ff6bf)
 ![S__7176199](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/93200996-a716-497f-8df4-6844c5d86053)
-![567724](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/3ca574c4-e399-438e-9f87-ba6b34dce5d1)
 
-![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/37ebdda5-10a2-49f4-b7fb-4818091efe74)
 
 
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/4acb9733-a967-4af2-9f2d-4240602d4751)
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/5f63df76-789f-47a9-8060-b719d2690360)
 
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/ead8c769-7401-43e0-801f-4cad0d830be9)
 
 
 https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/60f47060-dcdd-4cec-955f-ce35f5ac3390
