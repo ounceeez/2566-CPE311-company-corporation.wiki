@@ -6,8 +6,7 @@ https://docs.google.com/spreadsheets/d/1fbuC52QwG818dsPy7yrvokTx3C4oTpvKadQpOwpW
 
 
 Project overall
-![B5D61F85-E788-4536-81CB-68AF79667833](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/eb44b28e-b02e-4358-9ece-3c1f7e1ff6bf)
-![S__7176199](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/93200996-a716-497f-8df4-6844c5d86053)
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/0b4f9643-2a69-40e5-b62f-df653607d75e)![S__7176199](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/154294343/93200996-a716-497f-8df4-6844c5d86053)
 
 
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/ead8c769-7401-43e0-801f-4cad0d830be9)
