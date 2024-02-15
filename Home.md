@@ -3,14 +3,12 @@ Welcome to the 2566-CPE311-company-corporation wiki!
 
 Here is our Gantt chart
 https://docs.google.com/spreadsheets/d/1fbuC52QwG818dsPy7yrvokTx3C4oTpvKadQpOwpWbys/edit?usp=sharing
-![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/28e57628-d1a2-4c79-8b4f-fc431bded845)
-![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/1283fed8-4dfa-4e02-949c-016ad9b35989)
-![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/aea07612-2e95-4103-a836-25ebfbf7b397)
-
 
 Project overall
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/0b4f9643-2a69-40e5-b62f-df653607d75e)![S__7176199]
-
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/28e57628-d1a2-4c79-8b4f-fc431bded845)
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/1283fed8-4dfa-4e02-949c-016ad9b35989)
+![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/144422351/aea07612-2e95-4103-a836-25ebfbf7b397)
 
 ![image](https://github.com/ounceeez/2566-CPE311-company-corporation/assets/153531342/ead8c769-7401-43e0-801f-4cad0d830be9)
 
